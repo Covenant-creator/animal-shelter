@@ -5,7 +5,41 @@ header{
      left:0;
      top:0;
      width:100%;
+     display:flex;
+     justify-content:space-between;
+     align-items:center;
 }
+h1{
+    margin-left:40px;
+    color:#D4D4D4;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+nav{
+    margin-right:40px
+}
+.head{
+    padding:20px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    font-family:cursive;
+}
+a:hover{
+    text-decoration:overline;
+    color:greenyellow;
+
+}
+.about-us, .adopt{
+    text-align:center;
+    color:#8B6E59;
+    font-family:cursive;
+    margin-left:50px;
+    margin-right:50px;
+}
+.about-us h2, .adopt h2{
+    text-decoration:underline;
+}
+
 .img{
     width:300px;
     height:200px;
@@ -19,15 +53,16 @@ header{
      background-color:#D4D4D4;   
 }
 main{
+    background-color:#D2E0C4;
     display:flex;
-    padding:20px;
-    margin-left:40px;
-    margin-right:40px;
+    margin-left:150px;
+    margin-right:150px;
     justify-content:center;
+    border-radius:25px;
 }
 .my-class{
     width:300px;
-    margin-left:20px;
+    margin-left:10px;
     border-radius:20px;
     padding:20px;
 }
@@ -39,8 +74,8 @@ main{
 }
 body{
     background-color:#E6F0E0;
-    margin:o;
-    padding-top:40px;
+    margin:0;
+    padding-top:80px;
     
 }
 .link{
@@ -51,4 +86,35 @@ body{
 .link:hover{
     color:greenyellow;
     text-decoration:underline;
+}
+button{
+    padding:20px;
+    width:10%;
+    background-color:#8B6E59;
+    color:white;
+    border-radius:20px;
+    border:1px #8B6E59;
+    margin-top:5px;
+}
+footer img{
+    width:20px;
+    height:20px;
+    align-items:end;
+}
+footer{
+    background-color:#8B6E59;
+    width:100%;
+    display:flex;
+    color:white;
+    justify-content:space-between;
+}
+.question{
+    margin-left:40px;
+}
+.info{
+    margin-right:40px;
+}
+footer a{
+    color:white;
+    text-decoration:none;
 }
