@@ -95,6 +95,10 @@ button{
     border-radius:20px;
     border:1px #8B6E59;
     margin-top:5px;
+    transition:box-shadow 0.3 ease;
+}
+button:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
 footer img{
     width:20px;
